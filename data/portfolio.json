@@ -36,6 +36,18 @@
       "liveUrl": "https://docs.google.com/presentation/d/1iYm6FUjm_A9e-S0af08QaTi9n_QD-JSmxQY_0WTR1vE/edit?usp=sharing"
     },
     {
+      "id": "featured-6",
+      "title": "IPL Player Impact Model: Mumbai Indians 2023–24",
+      "description": "How much did each ball change the course of an innings? XGBoost models estimate the expected runs and wicket probability of every delivery, with match-level cross-validation, to score players as Runs and Wickets Above Average. A per-delivery Impact metric built on a fitted resource curve captures how each ball moved the game. An interactive Streamlit dashboard breaks the results down by player and phase across the 2023 and 2024 seasons.",
+      "thumbnail": "/images/projects/mi-impact.png",
+      "previewVideo": "",
+      "tags": ["Python", "XGBoost", "scikit-learn", "pandas", "Streamlit", "Plotly", "Cricket Analytics"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "Data Science / Analytics",
+      "githubUrl": "https://github.com/nisarg-m-shah/Mumbai-2023-24-Analysis-Hackathon"
+    },
+    {
       "id": "featured-3",
       "title": "Debunking the Left-Right Batting Advantage",
       "description": "Contributed to an independent-study analysis of whether left-right batting partnerships are inherently better in international Test cricket. The heart of the study is a strike-change analysis: for every delivery where the strike had changed on the previous ball, the outcome (runs scored, dismissal) on that exact delivery is compared across left-left, right-right, and left-right pairings — spanning 750+ matches, 200,000+ strike changes, 100,000+ runs, and nearly 4,000 dismissals. The same strike-change comparison is repeated using only the top seven partnerships per match to limit lower-order noise. Supporting analyses compare partnership batting averages, total runs, and strike rates across all combinations. Because player names differed between the ball-by-ball and batting-hand datasets, the team joined them with a fuzzy matching algorithm that reached 96% accuracy. In every view — plain comparisons and strike-change alike — the differences between left-right and same-handed combinations were too small to establish a meaningful advantage.",
@@ -123,6 +135,54 @@
       "duration": "2 months",
       "maturityRating": "Data Science / Analytics",
       "liveUrl": "https://pat-ai-maf6edxnuysrl84qfmjgwt.streamlit.app"
+    },
+    {
+      "id": "project-13",
+      "title": "IPL Player Impact Model: Mumbai Indians 2023–24",
+      "description": "How much did each ball change the course of an innings? XGBoost models estimate the expected runs and wicket probability of every delivery, with match-level cross-validation, to score players as Runs and Wickets Above Average. A per-delivery Impact metric built on a fitted resource curve captures how each ball moved the game. An interactive Streamlit dashboard breaks the results down by player and phase across the 2023 and 2024 seasons.",
+      "thumbnail": "/images/projects/mi-impact.png",
+      "previewVideo": "",
+      "tags": ["Python", "XGBoost", "scikit-learn", "pandas", "Streamlit", "Plotly", "Cricket Analytics"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "Data Science / Analytics",
+      "githubUrl": "https://github.com/nisarg-m-shah/Mumbai-2023-24-Analysis-Hackathon"
+    },
+    {
+      "id": "project-14",
+      "title": "AI Chat Assistant",
+      "description": "A streaming AI chat application built on FastAPI and MongoDB. Replies arrive token by token from an open-weight model served through an OpenAI-compatible API. It supports guest and signed-in sessions, image and document input, message editing with version history, and a tone setting applied on the server.",
+      "thumbnail": "/images/projects/ai-chat.png",
+      "previewVideo": "",
+      "tags": ["Python", "FastAPI", "MongoDB", "LLM APIs", "JavaScript"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "AI Engineering",
+      "githubUrl": "https://github.com/nisarg-m-shah/Quantiphi-Vibe-Coding-Round"
+    },
+    {
+      "id": "project-15",
+      "title": "Olist E-Commerce BI Dashboard",
+      "description": "A two-person project that turns Power BI reports on 99,000+ Brazilian e-commerce orders into a five-page Streamlit app. I owned the delivery and customer review pages, including their DAX measures, a buyer to seller to outcome Sankey and a carrier handoff latency heatmap.",
+      "thumbnail": "/images/projects/olist-bi.png",
+      "previewVideo": "",
+      "tags": ["Python", "Streamlit", "pandas", "Plotly", "Power BI"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "Data Science / Analytics",
+      "githubUrl": "https://github.com/nisarg-m-shah/Ollist-Business-Intelligence"
+    },
+    {
+      "id": "project-16",
+      "title": "Wallet Tracker",
+      "description": "A multi-user personal finance tracker designed for fast entry. Balances are recomputed from checkpoints instead of running deltas, and shared expenses go through a Splitwise-style clearing account. It runs on SQLite locally and on Postgres when deployed.",
+      "thumbnail": "/images/projects/wallet-tracker.png",
+      "previewVideo": "",
+      "tags": ["Python", "Streamlit", "SQL", "SQLAlchemy", "PostgreSQL", "Plotly"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "Full Stack",
+      "githubUrl": "https://github.com/nisarg-m-shah/Wallet-App"
     }
   ],
   "achievements": [
@@ -183,6 +243,7 @@
     { "id": "xgboost", "name": "XGBoost", "category": "ML / Data" },
     { "id": "shap", "name": "SHAP", "category": "ML / Data" },
     { "id": "optuna", "name": "Optuna", "category": "ML / Data" },
+    { "id": "power-bi", "name": "Power BI", "category": "ML / Data" },
     { "id": "matplotlib", "name": "Matplotlib", "category": "ML / Data" },
     { "id": "networkx", "name": "NetworkX", "category": "ML / Data" },
     { "id": "streamlit", "name": "Streamlit", "category": "ML / Data" },
@@ -191,6 +252,10 @@
     { "id": "seaborn", "name": "Seaborn", "category": "ML / Data" },
     { "id": "plotly", "name": "Plotly", "category": "ML / Data" },
     { "id": "aws-ec2", "name": "AWS EC2", "category": "Cloud & Tools" },
+    { "id": "fastapi", "name": "FastAPI", "category": "Cloud & Tools" },
+    { "id": "mongodb", "name": "MongoDB", "category": "Cloud & Tools" },
+    { "id": "postgresql", "name": "PostgreSQL", "category": "Cloud & Tools" },
+    { "id": "llm-apis", "name": "LLM APIs", "category": "AI Engineering" },
     { "id": "docker", "name": "Docker", "category": "Cloud & Tools" },
     { "id": "hadoop", "name": "Hadoop", "category": "Cloud & Tools" },
     { "id": "apache-spark", "name": "Apache Spark", "category": "Cloud & Tools" },
@@ -320,7 +385,7 @@
           },
           {
             "id": "about-jour-8",
-            "label": "Independent research — Criteo, Uniswap V3, Left-Right"
+            "label": "Independent research — Criteo, Uniswap V3, Left-Right, IPL Impact"
           }
         ]
       }
