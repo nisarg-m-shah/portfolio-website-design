@@ -15,7 +15,7 @@ import { PortfolioData, Project } from "@/types/portfolio"
 export default function AboutPage() {
   const data = portfolioData as PortfolioData
 
-  const selectedIds = ["featured-3", "featured-4", "featured-5", "project-12"]
+  const selectedIds = ["featured-3", "featured-4", "featured-5", "project-15"]
   const all = [...data.featuredProjects, ...data.allProjects]
   const selected = selectedIds
     .map((id) => all.find((project) => project.id === id))

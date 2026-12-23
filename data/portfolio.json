@@ -37,8 +37,8 @@
     },
     {
       "id": "featured-6",
-      "title": "Mumbai Indians: Scouting & Strategy Review",
-      "description": "Data Premier League 2026, preliminary round: pick one IPL team, review its 2023–24 performance and recommend how to scout and play the next season. I chose Mumbai Indians. XGBoost models set the expected runs and wicket probability of every delivery, so players are judged by Runs and Wickets Above Average (RAA/WAA) and a per-delivery Impact metric. Those measures drive the batting and bowling review by phase and matchup, along with the scouting and tactical recommendations. A Streamlit dashboard lets you explore the results by player, phase and season.",
+      "title": "DPL 2026: Playoffs to Wooden Spoon",
+      "description": "Data Premier League 2026, preliminary round: a franchise strategy review of how Mumbai Indians went from the 2023 playoffs to last place in 2024, and whether tactics, execution or selection was to blame. The final deliverable is a slide deck that ends in six specific tactical and scouting fixes. XGBoost baselines value every ball in Runs and Wickets Above Average (RAA/WAA) and Impact, with match-level bootstrap intervals. Key findings: overs 7–10 went to pace instead of front-line spin, and batting value outside off stump swung sharply negative. The effects of the Hardik-for-Green trade and the new bowling signings could not be separated from chance. A Streamlit dashboard supported the analysis.",
       "thumbnail": "/images/projects/mi-impact.png",
       "previewVideo": "",
       "tags": ["Python", "XGBoost", "scikit-learn", "pandas", "Streamlit", "Plotly", "Cricket Analytics"],
@@ -88,6 +88,54 @@
       "githubUrl": "https://github.com/nisarg-m-shah/IPL-Fantasy-2026"
     },
     {
+      "id": "project-12",
+      "title": "PAT.ai: Data Analysis Assistant",
+      "description": "Wish you could explore a dataset without writing pandas code? PAT.ai is a Streamlit-based data analysis assistant that turns plain-English questions into real analytics. Type something like 'how does revenue vary by region?', and the app maps your query to a predefined analytical workflow, runs the statistical analysis quietly in the background, and returns a clean Plotly chart. It's a fast, conversational on-ramp to exploratory data analysis for anyone who wants answers, not syntax.",
+      "thumbnail": "/images/projects/pat-ai.png",
+      "previewVideo": "",
+      "tags": ["Python", "Streamlit", "Pandas", "NumPy", "Plotly", "EDA", "Statistical Analysis"],
+      "year": "2026",
+      "duration": "2 months",
+      "maturityRating": "Data Science / Analytics",
+      "liveUrl": "https://pat-ai-maf6edxnuysrl84qfmjgwt.streamlit.app"
+    },
+    {
+      "id": "project-14",
+      "title": "AI Chat Assistant",
+      "description": "A streaming AI chat application built on FastAPI and MongoDB. Replies arrive token by token from an open-weight model served through an OpenAI-compatible API. It supports guest and signed-in sessions, image and document input, message editing with version history, and a tone setting applied on the server.",
+      "thumbnail": "/images/projects/ai-chat.png",
+      "previewVideo": "",
+      "tags": ["Python", "FastAPI", "MongoDB", "LLM APIs", "JavaScript"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "AI Engineering",
+      "githubUrl": "https://github.com/nisarg-m-shah/Quantiphi-Vibe-Coding-Round"
+    },
+    {
+      "id": "project-15",
+      "title": "Olist E-Commerce BI Dashboard",
+      "description": "A two-person project that turns Power BI reports on 99,000+ Brazilian e-commerce orders into a five-page Streamlit app. I owned the delivery and customer review pages, including their DAX measures, a buyer to seller to outcome Sankey and a carrier handoff latency heatmap.",
+      "thumbnail": "/images/projects/olist-bi.png",
+      "previewVideo": "",
+      "tags": ["Python", "Streamlit", "pandas", "Plotly", "Power BI"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "Data Science / Analytics",
+      "githubUrl": "https://github.com/nisarg-m-shah/Ollist-Business-Intelligence"
+    },
+    {
+      "id": "project-16",
+      "title": "Wallet Tracker",
+      "description": "A multi-user personal finance tracker designed for fast entry. Balances are recomputed from checkpoints instead of running deltas, and shared expenses go through a Splitwise-style clearing account. It runs on SQLite locally and on Postgres when deployed.",
+      "thumbnail": "/images/projects/wallet-tracker.png",
+      "previewVideo": "",
+      "tags": ["Python", "Streamlit", "SQL", "SQLAlchemy", "PostgreSQL", "Plotly"],
+      "year": "2026",
+      "duration": "",
+      "maturityRating": "Full Stack",
+      "githubUrl": "https://github.com/nisarg-m-shah/Wallet-App"
+    },
+    {
       "id": "project-7",
       "title": "Uniswap V3 LP Position Profitability Prediction",
       "description": "What happens when you open a concentrated liquidity position on Uniswap V3 — will it actually make money? This model estimates that at the moment of opening, using only information available then. Trained on 62,250 closed positions from 9 on-chain data sources across the ten highest-volume pools, with a leakage audit and chronological splits. XGBoost reached 0.596 test ROC-AUC against 0.580 for Logistic Regression, a modest but leakage-free signal. The sharpest pattern: the 601 positions whose range did not overlap the pool's recently traded range were profitable 23% of the time, compared with 60% for the rest.",
@@ -125,21 +173,9 @@
       "liveUrl": "https://drive.google.com/file/d/1q5uOqd5p3Fu06hYY4xN2_rtJLzx0Z2jW/view?usp=sharing"
     },
     {
-      "id": "project-12",
-      "title": "PAT.ai: Data Analysis Assistant",
-      "description": "Wish you could explore a dataset without writing pandas code? PAT.ai is a Streamlit-based data analysis assistant that turns plain-English questions into real analytics. Type something like 'how does revenue vary by region?', and the app maps your query to a predefined analytical workflow, runs the statistical analysis quietly in the background, and returns a clean Plotly chart. It's a fast, conversational on-ramp to exploratory data analysis for anyone who wants answers, not syntax.",
-      "thumbnail": "/images/projects/pat-ai.png",
-      "previewVideo": "",
-      "tags": ["Python", "Streamlit", "Pandas", "NumPy", "Plotly", "EDA", "Statistical Analysis"],
-      "year": "2026",
-      "duration": "2 months",
-      "maturityRating": "Data Science / Analytics",
-      "liveUrl": "https://pat-ai-maf6edxnuysrl84qfmjgwt.streamlit.app"
-    },
-    {
       "id": "project-13",
-      "title": "Mumbai Indians: Scouting & Strategy Review",
-      "description": "Data Premier League 2026, preliminary round: pick one IPL team, review its 2023–24 performance and recommend how to scout and play the next season. I chose Mumbai Indians. XGBoost models set the expected runs and wicket probability of every delivery, so players are judged by Runs and Wickets Above Average (RAA/WAA) and a per-delivery Impact metric. Those measures drive the batting and bowling review by phase and matchup, along with the scouting and tactical recommendations. A Streamlit dashboard lets you explore the results by player, phase and season.",
+      "title": "DPL 2026: Playoffs to Wooden Spoon",
+      "description": "Data Premier League 2026, preliminary round: a franchise strategy review of how Mumbai Indians went from the 2023 playoffs to last place in 2024, and whether tactics, execution or selection was to blame. The final deliverable is a slide deck that ends in six specific tactical and scouting fixes. XGBoost baselines value every ball in Runs and Wickets Above Average (RAA/WAA) and Impact, with match-level bootstrap intervals. Key findings: overs 7–10 went to pace instead of front-line spin, and batting value outside off stump swung sharply negative. The effects of the Hardik-for-Green trade and the new bowling signings could not be separated from chance. A Streamlit dashboard supported the analysis.",
       "thumbnail": "/images/projects/mi-impact.png",
       "previewVideo": "",
       "tags": ["Python", "XGBoost", "scikit-learn", "pandas", "Streamlit", "Plotly", "Cricket Analytics"],
@@ -147,42 +183,6 @@
       "duration": "",
       "maturityRating": "Data Science / Analytics",
       "githubUrl": "https://github.com/nisarg-m-shah/Mumbai-2023-24-Analysis-Hackathon"
-    },
-    {
-      "id": "project-14",
-      "title": "AI Chat Assistant",
-      "description": "A streaming AI chat application built on FastAPI and MongoDB. Replies arrive token by token from an open-weight model served through an OpenAI-compatible API. It supports guest and signed-in sessions, image and document input, message editing with version history, and a tone setting applied on the server.",
-      "thumbnail": "/images/projects/ai-chat.png",
-      "previewVideo": "",
-      "tags": ["Python", "FastAPI", "MongoDB", "LLM APIs", "JavaScript"],
-      "year": "2026",
-      "duration": "",
-      "maturityRating": "AI Engineering",
-      "githubUrl": "https://github.com/nisarg-m-shah/Quantiphi-Vibe-Coding-Round"
-    },
-    {
-      "id": "project-15",
-      "title": "Olist E-Commerce BI Dashboard",
-      "description": "A two-person project that turns Power BI reports on 99,000+ Brazilian e-commerce orders into a five-page Streamlit app. I owned the delivery and customer review pages, including their DAX measures, a buyer to seller to outcome Sankey and a carrier handoff latency heatmap.",
-      "thumbnail": "/images/projects/olist-bi.png",
-      "previewVideo": "",
-      "tags": ["Python", "Streamlit", "pandas", "Plotly", "Power BI"],
-      "year": "2026",
-      "duration": "",
-      "maturityRating": "Data Science / Analytics",
-      "githubUrl": "https://github.com/nisarg-m-shah/Ollist-Business-Intelligence"
-    },
-    {
-      "id": "project-16",
-      "title": "Wallet Tracker",
-      "description": "A multi-user personal finance tracker designed for fast entry. Balances are recomputed from checkpoints instead of running deltas, and shared expenses go through a Splitwise-style clearing account. It runs on SQLite locally and on Postgres when deployed.",
-      "thumbnail": "/images/projects/wallet-tracker.png",
-      "previewVideo": "",
-      "tags": ["Python", "Streamlit", "SQL", "SQLAlchemy", "PostgreSQL", "Plotly"],
-      "year": "2026",
-      "duration": "",
-      "maturityRating": "Full Stack",
-      "githubUrl": "https://github.com/nisarg-m-shah/Wallet-App"
     }
   ],
   "achievements": [

@@ -105,6 +105,22 @@ export function ProjectModal({ item, isOpen, onClose, skills, onSkillClick }: Pr
               loop
               playsInline
             />
+          ) : isProject(item) ? (
+            <>
+              <Image
+                src={item.thumbnail}
+                alt=""
+                aria-hidden
+                fill
+                className="scale-110 object-cover opacity-50 blur-2xl"
+              />
+              <Image
+                src={item.thumbnail}
+                alt={item.title}
+                fill
+                className="object-contain md:object-right md:pr-16"
+              />
+            </>
           ) : (
             <Image
               src={item.thumbnail}
@@ -118,7 +134,7 @@ export function ProjectModal({ item, isOpen, onClose, skills, onSkillClick }: Pr
 
           {/* Desktop title overlay */}
           <div className="absolute bottom-0 left-0 right-0 hidden p-6 md:block">
-            <h2 className="text-3xl font-bold text-foreground md:text-4xl">
+            <h2 className={cn("text-3xl font-bold text-foreground md:text-4xl", isProject(item) && !hasVideo && "max-w-[55%]")}>
               {item.title}
             </h2>
           </div>
