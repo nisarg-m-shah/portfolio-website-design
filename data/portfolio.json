@@ -37,8 +37,8 @@
     },
     {
       "id": "featured-6",
-      "title": "IPL Player Impact Model: Mumbai Indians 2023–24",
-      "description": "How much did each ball change the course of an innings? XGBoost models estimate the expected runs and wicket probability of every delivery, with match-level cross-validation, to score players as Runs and Wickets Above Average. A per-delivery Impact metric built on a fitted resource curve captures how each ball moved the game. An interactive Streamlit dashboard breaks the results down by player and phase across the 2023 and 2024 seasons.",
+      "title": "Mumbai Indians: Scouting & Strategy Review",
+      "description": "Data Premier League 2026, preliminary round: pick one IPL team, review its 2023–24 performance and recommend how to scout and play the next season. I chose Mumbai Indians. XGBoost models set the expected runs and wicket probability of every delivery, so players are judged by Runs and Wickets Above Average (RAA/WAA) and a per-delivery Impact metric. Those measures drive the batting and bowling review by phase and matchup, along with the scouting and tactical recommendations. A Streamlit dashboard lets you explore the results by player, phase and season.",
       "thumbnail": "/images/projects/mi-impact.png",
       "previewVideo": "",
       "tags": ["Python", "XGBoost", "scikit-learn", "pandas", "Streamlit", "Plotly", "Cricket Analytics"],
@@ -120,7 +120,7 @@
       "previewVideo": "",
       "tags": ["Python", "Web Scraping", "Statistical Analysis", "Data Visualisation", "Cricket Analytics","EDA","Pandas"],
       "year": "2023",
-      "duration": "2 months",
+      "duration": "3 months",
       "maturityRating": "Data Science / Analytics",
       "liveUrl": "https://drive.google.com/file/d/1q5uOqd5p3Fu06hYY4xN2_rtJLzx0Z2jW/view?usp=sharing"
     },
@@ -138,8 +138,8 @@
     },
     {
       "id": "project-13",
-      "title": "IPL Player Impact Model: Mumbai Indians 2023–24",
-      "description": "How much did each ball change the course of an innings? XGBoost models estimate the expected runs and wicket probability of every delivery, with match-level cross-validation, to score players as Runs and Wickets Above Average. A per-delivery Impact metric built on a fitted resource curve captures how each ball moved the game. An interactive Streamlit dashboard breaks the results down by player and phase across the 2023 and 2024 seasons.",
+      "title": "Mumbai Indians: Scouting & Strategy Review",
+      "description": "Data Premier League 2026, preliminary round: pick one IPL team, review its 2023–24 performance and recommend how to scout and play the next season. I chose Mumbai Indians. XGBoost models set the expected runs and wicket probability of every delivery, so players are judged by Runs and Wickets Above Average (RAA/WAA) and a per-delivery Impact metric. Those measures drive the batting and bowling review by phase and matchup, along with the scouting and tactical recommendations. A Streamlit dashboard lets you explore the results by player, phase and season.",
       "thumbnail": "/images/projects/mi-impact.png",
       "previewVideo": "",
       "tags": ["Python", "XGBoost", "scikit-learn", "pandas", "Streamlit", "Plotly", "Cricket Analytics"],
@@ -385,7 +385,7 @@
           },
           {
             "id": "about-jour-8",
-            "label": "Independent research — Criteo, Uniswap V3, Left-Right, IPL Impact"
+            "label": "Independent research — Criteo, Uniswap V3, Left-Right · Data Premier League 2026"
           }
         ]
       }
