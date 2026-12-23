@@ -13,10 +13,10 @@
     {
       "id": "featured-4",
       "title": "Uniswap V3 LP Position Profitability Prediction",
-      "description": "What happens when you open a concentrated liquidity position on Uniswap V3 — will it actually make money? This model predicts exactly that at the moment of opening, giving liquidity providers data-driven guidance on where to set their price range. Trained on 62,250 closed positions pulled from 9 on-chain data sources across the highest-volume pools, with custom features for tick ranges, fee events, and partial withdrawals. Logistic Regression and XGBoost were evaluated using chronological splits to avoid temporal leakage, and SHAP revealed the headline insight: positions whose price range didn't overlap the pool's recently traded range were profitable just 23% of the time — versus 60% when they did.",
+      "description": "What happens when you open a concentrated liquidity position on Uniswap V3 — will it actually make money? This model estimates that at the moment of opening, using only information available then. Trained on 62,250 closed positions from 9 on-chain data sources across the ten highest-volume pools, with a leakage audit and chronological splits. XGBoost reached 0.596 test ROC-AUC against 0.580 for Logistic Regression, a modest but leakage-free signal. The sharpest pattern: the 601 positions whose range did not overlap the pool's recently traded range were profitable 23% of the time, compared with 60% for the rest.",
       "thumbnail": "/images/Uniswap-V3-LP-Prediction.png",
       "previewVideo": "",
-      "tags": ["Python", "pandas", "XGBoost", "scikit-learn", "SHAP", "Dune Analytics"],
+      "tags": ["Python", "pandas", "SQL", "XGBoost", "scikit-learn", "SHAP", "Optuna", "Dune Analytics"],
       "year": "2026",
       "duration": "3 months",
       "maturityRating": "AI/ML",
@@ -78,12 +78,12 @@
     {
       "id": "project-7",
       "title": "Uniswap V3 LP Position Profitability Prediction",
-      "description": "What happens when you open a concentrated liquidity position on Uniswap V3 — will it actually make money? This model predicts exactly that at the moment of opening, giving liquidity providers data-driven guidance on where to set their price range. Trained on 62,250 closed positions pulled from 9 on-chain data sources across the highest-volume pools, with custom features for tick ranges, fee events, and partial withdrawals. Logistic Regression and XGBoost were evaluated using chronological splits to avoid temporal leakage, and SHAP revealed the headline insight: positions whose price range didn't overlap the pool's recently traded range were profitable just 23% of the time — versus 60% when they did.",
+      "description": "What happens when you open a concentrated liquidity position on Uniswap V3 — will it actually make money? This model estimates that at the moment of opening, using only information available then. Trained on 62,250 closed positions from 9 on-chain data sources across the ten highest-volume pools, with a leakage audit and chronological splits. XGBoost reached 0.596 test ROC-AUC against 0.580 for Logistic Regression, a modest but leakage-free signal. The sharpest pattern: the 601 positions whose range did not overlap the pool's recently traded range were profitable 23% of the time, compared with 60% for the rest.",
       "thumbnail": "/images/Uniswap-V3-LP-Prediction.png",
       "previewVideo": "",
-      "tags": ["Python", "pandas", "XGBoost", "scikit-learn", "SHAP", "Dune Analytics"],
-      "year": "2024",
-      "duration": "6 months",
+      "tags": ["Python", "pandas", "SQL", "XGBoost", "scikit-learn", "SHAP", "Optuna", "Dune Analytics"],
+      "year": "2026",
+      "duration": "3 months",
       "maturityRating": "AI/ML",
       "githubUrl": "https://github.com/nisarg-m-shah/Research-Project-1"
     },
@@ -94,8 +94,8 @@
       "thumbnail": "/images/Criteo-CTR-Prediction.png",
       "previewVideo": "",
       "tags": ["Python", "PySpark", "Apache Spark", "scikit-learn", "AWS EC2", "Docker"],
-      "year": "2024",
-      "duration": "3 months",
+      "year": "2026",
+      "duration": "1 month",
       "maturityRating": "AI/ML",
       "githubUrl": "https://github.com/nisarg-m-shah/ET-2-CIA-2",
       "liveUrl": "https://docs.google.com/presentation/d/1iYm6FUjm_A9e-S0af08QaTi9n_QD-JSmxQY_0WTR1vE/edit?usp=sharing"
@@ -152,12 +152,12 @@
     {
       "id": "achievement-3",
       "title": "Intro to Machine Learning",
-      "description": "Completed Kaggle's introductory SQL certification, covering fundamental SQL concepts and querying relational data.",
+      "description": "Completed Kaggle's Intro to Machine Learning course, covering core model building and validation.",
       "thumbnail": "/images/certifications/sql.png",
       "previewVideo": "",
-      "tags": ["SQL", "Relational Databases", "Data Querying"],
-      "year": "",
-      "maturityRating": "Data / SQL",
+      "tags": ["Machine Learning", "Model Validation"],
+      "year": "2025",
+      "maturityRating": "AI/ML",
       "issuer": "Kaggle"
     },
     {
@@ -180,6 +180,9 @@
     { "id": "pandas", "name": "Pandas", "category": "ML / Data" },
     { "id": "numpy", "name": "NumPy", "category": "ML / Data" },
     { "id": "scikit-learn", "name": "Scikit-Learn", "category": "ML / Data" },
+    { "id": "xgboost", "name": "XGBoost", "category": "ML / Data" },
+    { "id": "shap", "name": "SHAP", "category": "ML / Data" },
+    { "id": "optuna", "name": "Optuna", "category": "ML / Data" },
     { "id": "matplotlib", "name": "Matplotlib", "category": "ML / Data" },
     { "id": "networkx", "name": "NetworkX", "category": "ML / Data" },
     { "id": "streamlit", "name": "Streamlit", "category": "ML / Data" },
@@ -377,7 +380,7 @@
         "summary": "Leakage-safe ML pipelines, distributed-processing benchmarks, and statistical studies on messy real-world data."
       }
     ],
-    "exploring": ["Cloud Computing", "MLOps", "AI Engineering", "Large-Scale ML Systems", "Data Infrastructure", "Applied AI"],
+    "exploring": ["Cloud Computing", "MLOps", "AI Engineering", "Large-Scale ML Systems", "Data Infrastructure", "Applied AI", "RAG & Agentic Workflows"],
     "lookingFor": "I'm looking for opportunities where I can work on meaningful data problems, build production-oriented analytical systems, and keep growing toward machine learning and AI engineering."
   }
 }
